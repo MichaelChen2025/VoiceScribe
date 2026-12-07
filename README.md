@@ -4,7 +4,7 @@
 
 Local speech-to-text and subtitles for macOS. Recognition runs on your Mac; audio never leaves it.
 
-**[⬇ 下载最新版 · Download](../../releases/latest)**
+**[⬇ 下载最新版 · Download](../../releases/latest)**　·　**[官网 · Website](https://voicescribe.mcslab.net)**
 
 Apple Silicon · macOS 14+
 
