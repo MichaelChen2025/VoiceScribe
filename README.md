@@ -8,6 +8,10 @@ Local speech-to-text and subtitles for macOS. Recognition runs on your Mac; audi
 
 Apple Silicon · macOS 14+
 
+> **关于源码**　VoiceScribe 仍在快速迭代，源码暂未公开，这个仓库目前用来发布版本、收集反馈。等功能和结构稳定下来，开放源码会是我们认真考虑的方向。如果你也期待这一天，欢迎点个 Star。
+>
+> **About the source**　VoiceScribe is still changing quickly, so the source isn't public yet; for now this repository hosts releases and feedback. Once things settle, opening it up is something we'll seriously consider. If you'd like to see that, a Star helps.
+
 ---
 
 ## 能做什么
