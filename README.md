@@ -72,6 +72,8 @@ mkv、webm 等格式需要先安装 [ffmpeg](https://formulae.brew.sh/formula/ff
 
 API Key 存在系统钥匙串中。导出字幕时可选原文、译文或双语。
 
+在中国大陆，Google 翻译无法使用，请按 [翻译服务配置教程](docs/translation.md) 改用智谱（免费）、DeepSeek、通义千问等国内服务。
+
 ### AI 润色
 
 默认关闭。开启后可选：
