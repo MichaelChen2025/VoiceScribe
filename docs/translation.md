@@ -5,6 +5,7 @@
 | 服务 | 费用 | 需要注册 | 适合 |
 | --- | --- | --- | --- |
 | [系统翻译](#系统翻译推荐) | 免费 | 不需要 | 大多数人，实时字幕最快 |
+| [本地 AI 模型](#本地-ai-模型) | 免费 | 不需要 | 离线翻译文字稿，macOS 14 也能用 |
 | [智谱](#智谱) | 免费 | 需要 | 想要更自然的译文 |
 | [DeepSeek](#deepseek) | 很便宜 | 需要 | 同上，速度更稳定 |
 | [通义千问](#通义千问阿里云百炼) | 新用户有免费额度 | 需要 | 已有阿里云账号 |
@@ -21,6 +22,15 @@ macOS 自带的翻译，在本机完成，不联网，不需要 Key。需要 mac
 3. 下载完成后即可离线使用。语言包可在 **系统设置 › 通用 › 语言与地区 › 翻译语言** 里管理
 
 实时字幕使用系统翻译时，句子还没说完译文就会跟着出来。日常对话的译文和 Google 相近；口语、术语多的内容，下面的 AI 服务译得更自然。
+
+## 本地 AI 模型
+
+用润色的本地模型（Qwen3-4B，约 2.3 GB）翻译，不联网、不需要 Key。只翻译文字稿；选它时实时字幕自动用系统翻译（macOS 14 用 Google）。
+
+1. **设置 › 润色** 下载本地模型（已经下载过就不用）
+2. **设置 › 翻译** 选 **本地 AI 模型（离线）**，或者在翻译面板里直接选
+
+译文口语化，适合做字幕；偶尔意译较多，重要内容请对照原文。
 
 ## 智谱
 
@@ -113,5 +123,6 @@ macOS 15 上需要打开主窗口或字幕窗口，系统才能翻译和弹出�
 Open **Settings › Translate** and pick a service.
 
 - **System translation** (macOS 15+, VoiceScribe 0.3.5+): on-device and free, no key. The first time a language is used, macOS asks to download it.
+- **Local AI model**: the built-in polish model (Qwen3-4B) translates saved transcripts offline; live captions then use system translation.
 - **Google** works without setup outside mainland China. **DeepL** needs an API key.
 - **OpenAI-compatible API**: choose a **Preset**, or *Custom* and enter a base URL, model and key. Services that work from mainland China are listed above with their base URL and model name; Ollama and LM Studio run on your Mac.
